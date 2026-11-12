@@ -1,5 +1,6 @@
 
-import { Link } from 'react-router'
+import Card from '../Components/ui/Card'
+import BackLink from '../Components/elements/BackLink'
 
 function WarhammerPage() {
   return (
@@ -9,26 +10,20 @@ function WarhammerPage() {
       <p>Выберите категорию генераторов.</p>
 
       <section className="page-links">
-        <Link
+        <Card
           to="/warhammer/characters"
-          className="nav-card"
-        >
-          <h2>Персонажи</h2>
-          <p>Генераторы персонажей</p>
-        </Link>
+          title="Персонажи"
+          text="Генераторы персонажей"
+        />
 
-        <Link
+        <Card
           to="/warhammer/equipment"
-          className="nav-card"
-        >
-          <h2>Снаряжение</h2>
-          <p>Генераторы оружия и экипировки</p>
-        </Link>
+          title="Снаряжение"
+          text="Генераторы оружия и экипировки"
+        />
       </section>
 
-      <Link to="/" className="back-link">
-        ← На главную
-      </Link>
+      <BackLink to="/" label="На главную" />
     </main>
   )
 }

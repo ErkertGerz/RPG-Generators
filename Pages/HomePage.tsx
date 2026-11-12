@@ -1,4 +1,5 @@
-import { Link } from "react-router";
+
+import Card from '../Components/ui/Card'
 
 function HomePage() {
   return (
@@ -8,18 +9,20 @@ function HomePage() {
       <p>Игровые системы</p>
 
       <section className="page-links">
-        <Link to="/warhammer" className="nav-card">
-          <h2>Warhammer 40,000</h2>
-          <p>Перейти к генераторам</p>
-        </Link>
+        <Card
+          to="/warhammer"
+          title="Warhammer 40,000"
+          text="Перейти к генераторам"
+        />
 
-        <div className="nav-card disabled-card">
-          <h2>Другие системы</h2>
-          <p>Раздел в разработке</p>
-        </div>
+        <Card
+          to="/other-systems"
+          title="Другие системы"
+          text="Перейти"
+        />
       </section>
     </main>
-  );
+  )
 }
 
-export default HomePage;
+export default HomePage

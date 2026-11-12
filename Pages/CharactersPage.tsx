@@ -1,4 +1,5 @@
-import { Link } from "react-router";
+import Card from "../Components/ui/Card";
+import BackLink from "../Components/elements/BackLink";
 
 function CharactersPage() {
   return (
@@ -6,25 +7,22 @@ function CharactersPage() {
       <h1>Генераторы персонажей</h1>
 
       <section className="page-links">
-        <div className="nav-card">
-          <h2>Космодесант</h2>
-          <p>Раздел в разработке</p>
-        </div>
+        <Card
+          to="/warhammer/characters/space-marine"
+          title="Космодесант"
+          text="Перейти"
+        />
 
-        <div className="nav-card">
-          <h2>Имперская гвардия</h2>
-          <p>Раздел в разработке</p>
-        </div>
+        <Card
+          to="/warhammer/characters/imperial-guard"
+          title="Имперская гвардия"
+          text="Перейти"
+        />
 
-        <div className="nav-card">
-          <h2>Эльдары</h2>
-          <p>Раздел в разработке</p>
-        </div>
+        <Card to="/warhammer/characters/eldar" title="Эльдары" text="Перейти" />
       </section>
 
-      <Link to="/warhammer" className="back-link">
-        ← Назад к Warhammer
-      </Link>
+      <BackLink to="/warhammer" label="Назад к Warhammer" />
     </main>
   );
 }
