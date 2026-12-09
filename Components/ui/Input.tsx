@@ -5,20 +5,20 @@
 // Подпись связана с полем через id (useId), так клик по подписи ставит курсор в поле,
 // а скринридер зачитывает и подпись, и ошибку.
 
-import { useId } from 'react'
-import type { ComponentProps } from 'react'
+import { useId } from "react";
+import type { ComponentProps } from "react";
 
-type InputProps = ComponentProps<'input'> & {
+type InputProps = ComponentProps<"input"> & {
   /** Подпись над полем */
-  label: string
+  label: string;
   /** Текст ошибки: если передан — поле подсвечивается и ошибка показывается под ним */
-  error?: string
-}
+  error?: string;
+};
 
 function Input({ label, error, id, className, ...rest }: InputProps) {
-  const autoId = useId()
-  const inputId = id ?? autoId
-  const errorId = `${inputId}-error`
+  const autoId = useId();
+  const inputId = id ?? autoId;
+  const errorId = `${inputId}-error`;
 
   return (
     <div className="field">
@@ -29,7 +29,7 @@ function Input({ label, error, id, className, ...rest }: InputProps) {
       <input
         {...rest}
         id={inputId}
-        className={className ? `field-input ${className}` : 'field-input'}
+        className={className ? `field-input ${className}` : "field-input"}
         aria-invalid={error ? true : undefined}
         aria-describedby={error ? errorId : undefined}
       />
@@ -41,7 +41,7 @@ function Input({ label, error, id, className, ...rest }: InputProps) {
         </span>
       )}
     </div>
-  )
+  );
 }
 
-export default Input
+export default Input;

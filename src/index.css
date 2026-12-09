@@ -5,59 +5,415 @@
 
 body {
   margin: 0;
-  background: #ee8c8c;
-  color: #000000;
-  font-family: Arial, sans-serif;
+  background: #1b131e;
+  color: #a300c0;
+  font-family: Luminari, fantasy;
 }
 
 .page {
   min-height: 100vh;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 60px 30px;
+  max-width: 11000px;
+  margin: 0;
+  padding: 80px 100px;
 }
 
 .page h1 {
   margin-bottom: 16px;
-  font-size: 32px;
-  color: #000000;
+  font-size: 64px;
+  color: #ffffff;
 }
 
 .page p {
-  color: #000000;
-  line-height: 1.6;
+  font-size: 28px;
+  color: #ffffff;
+  line-height: 1.5;
 }
 
 .page-links {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, 400px); 
   gap: 16px;
   margin: 35px 0;
+  justify-content: start; 
 }
 
 .nav-card {
   display: block;
-  padding: 15px;
-  background: #f4cbcb;
+  padding: 16px;
+  background: #322337;
+  border: 3px solid #a300c0;
   color: inherit;
   text-decoration: none;
   transition:
-    background 0.2s,
-    border-color 0.2s;
+    background 0.5s,
+    border-color 0.5s;
 }
 
 .nav-card:hover {
-  background: #000000;
-  border-color: #000000;
+  background: #1b131e;
+  border-color: #ffffff;
 }
 
 .back-link {
   display: inline-block;
   margin-top: 20px;
-  color: #000000;
+  color: #a300c0;
   text-decoration: none;
+  transition: color 0.2s;
+  
 }
 
 .back-link:hover {
-  text-decoration: underline;
+  color: #ffffff;
+  transition: color 0.2s;
+    
 }
+
+
+
+
+
+/* Общий контейнер подробной страницы */
+.entity-details {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0;
+  padding: 32px;
+  color: #ffffff;
+}
+
+/* Название и описание объекта */
+.entity-header {
+  margin-bottom: 32px;
+}
+
+.entity-header h1 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: 3rem;
+}
+
+.entity-header p {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+
+/* Две основные колонки */
+.entity-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  gap: 24px;
+  align-items: start;
+}
+
+/* Общий стиль двух больших блоков */
+.entity-characteristics,
+.entity-image {
+  padding: 24px;
+  background-color: #1b131e;
+  border: 3px solid #ffffff;
+  
+}
+
+.entity-characteristics h2,
+.entity-image h2 {
+  margin: 0 0 20px;
+  color: #746680;
+  font-size: 2rem;
+}
+
+/* Отдельная группа характеристик */
+.entity-section {
+  margin-bottom: 20px;
+  padding: 16px;
+  background-color: #ffffff;
+}
+
+.entity-section:last-child {
+  margin-bottom: 0;
+}
+
+.entity-section h3 {
+  margin: 0 0 12px;
+  color: #190529;
+  font-size: 1.05rem;
+}
+
+/* Одна строка: название характеристики и её значение */
+.entity-characteristic {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 9px 0;
+  border-bottom: 1px solid #a295ae;
+}
+
+.entity-characteristic:last-child {
+  border-bottom: none;
+}
+
+.entity-characteristic span:first-child {
+  color: #661169;
+}
+
+.entity-characteristic span:last-child {
+  color: #443549;
+  font-weight: 700;
+}
+
+/* Блок изображения */
+.entity-image img {
+  display: block;
+  width: 100%;
+  max-height: 600px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+
+
+/* ==================================
+   Шапка сайта
+   ================================== */
+
+.site-header {
+  width: 100%;
+  background-color: #140f15;
+  border-bottom: 3px solid #554c5b;
+}
+
+.site-header__inner {
+  max-width: 11000px;
+  min-height: 80px;
+  margin: 0 auto;
+  padding: 14px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.site-brand__title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.site-brand__subtitle {
+  font-size: 12px;
+  color: #9419bd;
+}
+
+
+
+/* ==================================
+   Навигация сайта
+   ================================== */
+
+.site-nav {
+  display: flex;
+  align-items: center;
+}
+
+.site-nav__list {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav__link {
+  display: block;
+  padding: 10px 14px;
+
+  color: #7b357a;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.site-nav__link:hover {
+  background-color: #f8f8f8;
+}
+
+.site-nav__link.is-active {
+  background-color: #ffffff;
+  color: #21042e;
+}
+
+
+
+/* ==================================
+   Универсальные кнопки
+   ================================== */
+
+.ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 10px 18px;
+
+  border: 1px solid transparent;
+  border-radius: 8px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s,
+    color 0.2s,
+    opacity 0.2s;
+}
+
+/* Основное действие */
+.ui-button--primary {
+  background-color: #b34f80;
+  border-color: #b34f80;
+  color: #ffffff;
+}
+
+.ui-button--primary:hover {
+  background-color: #963c68;
+  border-color: #963c68;
+}
+
+/* Дополнительное действие */
+.ui-button--secondary {
+  background-color: #fceaf2;
+  border-color: #d9a5ba;
+  color: #914467;
+}
+
+.ui-button--secondary:hover {
+  background-color: #f5d6e4;
+}
+
+/* Потенциально опасное действие */
+.ui-button--danger {
+  background-color: #b94b55;
+  border-color: #b94b55;
+  color: #ffffff;
+}
+
+.ui-button--danger:hover {
+  background-color: #983b45;
+  border-color: #983b45;
+}
+
+/* Состояние недоступной кнопки */
+.ui-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Видимая рамка при навигации с клавиатуры */
+.ui-button:focus-visible {
+  outline: 3px solid #e6a4c1;
+  outline-offset: 3px;
+}
+
+
+/* ==================================
+   Модальное окно
+   ================================== */
+
+/* Затемнённый фон поверх страницы */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+  background-color: rgba(40, 20, 30, 0.55);
+}
+
+/* Само окно */
+.modal-window {
+  width: 100%;
+  max-width: 500px;
+  max-height: 85vh;
+  overflow-y: auto;
+
+  padding: 24px;
+
+  background-color: #fff0f6;
+  border: 1px solid #f0c9da;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(40, 20, 30, 0.25);
+}
+
+/* Заголовок и кнопка закрытия */
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  margin-bottom: 20px;
+}
+
+.modal-header h2 {
+  margin: 0;
+  color: #a84473;
+  font-size: 1.35rem;
+}
+
+/* Крестик */
+.modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+
+  background-color: transparent;
+  color: #914467;
+
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  background-color: #f5d6e4;
+}
+
+/* Содержимое */
+.modal-content {
+  color: #493541;
+  line-height: 1.6;
+}
+
+
