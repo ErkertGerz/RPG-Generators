@@ -7,6 +7,7 @@ import CharactersPage from '../Pages/CharactersPage'
 import EquipmentPage from '../Pages/EquipmentPage'
 import NotFoundPage from '../Pages/NotFoundPage'
 import SpaceMarinePage from '../Pages/SpaceMarinePage'
+import XenosPage from '../Pages/XenosPage'
 
 import StubPage from '../Components/elements/StubPage'
 
@@ -39,6 +40,11 @@ function AppRoutes() {
       <Route
         path="/warhammer/characters/space-marine"
         element={<SpaceMarinePage />}
+      />
+
+      <Route
+        path="/warhammer/characters/xenos"
+        element={<XenosPage />}
       />
 
       <Route

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Изображение пока не добавлено">
+  <rect width="400" height="500" fill="#241a29"/>
+  <rect x="12" y="12" width="376" height="476" fill="none" stroke="#a300c0" stroke-width="3" stroke-dasharray="10 8"/>
+  <ellipse cx="200" cy="210" rx="78" ry="98" fill="#322337" stroke="#a300c0" stroke-width="4"/>
+  <ellipse cx="170" cy="200" rx="16" ry="26" fill="#a300c0" transform="rotate(-18 170 200)"/>
+  <ellipse cx="230" cy="200" rx="16" ry="26" fill="#a300c0" transform="rotate(18 230 200)"/>
+  <path d="M168 262 Q200 286 232 262" fill="none" stroke="#a300c0" stroke-width="4" stroke-linecap="round"/>
+  <text x="200" y="400" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#d7c4de">Изображение</text>
+  <text x="200" y="430" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#d7c4de">пока не добавлено</text>
+</svg>

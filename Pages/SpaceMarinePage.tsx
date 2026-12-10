@@ -10,7 +10,7 @@ const testCharacter = {
     'Представитель ордена Космических Десантников. Воин, созданный для защиты Империума.',
 
   // 1. Добавили путь к картинке
-  image: '/Images/test-astartes.jpg', 
+  image: 'Images/test-astartes.jpg',
 
   sections: [
     {

@@ -14,6 +14,12 @@ function CharactersPage() {
         />
 
         <Card
+          to="/warhammer/characters/xenos"
+          title="Ксеносы"
+          text="Перейти"
+        />
+
+        <Card
           to="/warhammer/characters/imperial-guard"
           title="Имперская гвардия"
           text="Перейти"
